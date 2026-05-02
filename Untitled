@@ -1,0 +1,27 @@
+# # gemini_client.py
+# # Only handles Gemini API calls - no parsing logic
+
+# import google.generativeai as genai
+
+# class GeminiAPIClient:
+#     """Pure API client - only makes Gemini API calls"""
+    
+#     def __init__(self, api_key, model):
+#         genai.configure(api_key=api_key)
+#         self.model = genai.GenerativeModel(model)
+#         self.vision_model = genai.GenerativeModel(model)
+    
+#     def call_for_text(self, prompt):
+#         """Make text-only API call to Gemini"""
+#         response = self.model.generate_content(prompt)
+#         return response.text
+    
+#     def call_for_image(self, prompt, image):
+#         """Make image API call to Gemini"""
+#         response = self.vision_model.generate_content([prompt, image])
+#         return response.text
+    
+#     def call_for_both(self, prompt, image):
+#         """Make combined image+text API call to Gemini"""
+#         response = self.vision_model.generate_content([prompt, image])
+#         return response.text
